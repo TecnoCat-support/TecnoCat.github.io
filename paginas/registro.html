@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Clientes — TECNOCAT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="../css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header id="encabezado">
+        <div class="marca">
+            <img src="imagenes/logotc.png" alt="Logo Tecnocat"  width="100" height="100">
+            <div>
+                <h1>TECNOCAT</h1>
+                <p>9 vidas de experiencia técnica</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menú -->
+    <nav id="menu">
+        <ul class="menu-principal">
+            <li><a href="../index.html">Inicio</a></li>
+            <li class="dropdown"><a href="#">Soporte</a>
+                <ul class="submenu">
+                    <li><a href="../index.html#presencial">Presencial</a></li>
+                    <li><a href="../index.html#distancia">A Distancia</a></li>
+                    <li><a href="soporte.html">Ver más</a></li>
+                    <li><a href="servicio.html">Reporta tu equipo</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="#">Mantenimiento</a>
+                <ul class="submenu">
+                    <li><a href="../index.html#preventivo">Preventivo</a></li>
+                    <li><a href="../index.html#correctivo">Correctivo</a></li>
+                    <li><a href="mantenimiento.html">Ver más</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="#">Asesoría</a>
+                <ul class="submenu">
+                    <li><a href="../index.html#clases">Clases</a></li>
+                    <li><a href="../index.html#cursos">Cursos</a></li>
+                    <li><a href="cursos.html">Catálogo completo</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="#">Ventas</a>
+                <ul class="submenu">
+                    <li><a href="../index.html#hardware">Hardware</a></li>
+                    <li><a href="../index.html#software">Software</a></li>
+                    <li><a href="ventas.html">Catálogo completo</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="#">Nosotros</a>
+                <ul class="submenu">
+                    <li><a href="../index.html#nosotros">Quiénes somos</a></li>
+                    <li><a href="../index.html#ubicacion">Ubicación</a></li>
+                    <li><a href="../index.html#sucursales">Sucursales</a></li>
+                    <li><a href="nosotros.html">Misión y Visión</a></li>
+                </ul>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li class="dropdown"><a href="#">Mi Cuenta</a>
+                <ul class="submenu">
+                    <li><a href="login.html">Iniciar sesión</a></li>
+                    <li><a href="registro.html">Registrarse</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="seccion">
+        <h1>📝 Registro de Clientes</h1>
+        <p class="descripcion">Crea tu cuenta para dar seguimiento a tus equipos y servicios con nosotros.</p>
+
+        <form class="form-contenedor" action="#" method="post">
+            <label for="r-nombre">Nombre completo</label>
+            <input type="text" id="r-nombre" placeholder="Escribe tu nombre">
+
+            <label for="r-correo">Correo electrónico</label>
+            <input type="email" id="r-correo" placeholder="correo@ejemplo.com">
+
+            <label for="r-password">Contraseña</label>
+            <input type="password" id="r-password">
+
+            <label for="r-edad">Edad</label>
+            <input type="number" id="r-edad">
+
+            <label>Género</label>
+            <div class="opciones">
+                <input type="radio" name="genero" id="r-hombre"><label for="r-hombre" style="display:inline;font-weight:400;">Hombre</label>
+                <input type="radio" name="genero" id="r-mujer"><label for="r-mujer" style="display:inline;font-weight:400;">Mujer</label>
+                <input type="radio" name="genero" id="r-otro"><label for="r-otro" style="display:inline;font-weight:400;">Otro</label>
+            </div>
+
+            <label for="r-estado">Estado</label>
+            <select id="r-estado">
+                <option>Estado de México</option>
+                <option>Ciudad de México</option>
+                <option>Jalisco</option>
+                <option>Nuevo León</option>
+                <option>Puebla</option>
+            </select>
+
+            <br><br>
+            <input type="checkbox" id="r-terminos">
+            <label for="r-terminos" style="display:inline;font-weight:400;">Acepto los términos y condiciones</label>
+
+            <div class="form-botones">
+                <input type="submit" value="Registrarse">
+                <input type="reset" value="Limpiar">
+            </div>
+            <p class="form-nota">¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a></p>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com/share/18h1Y7NTkq/" target="_blank"> <img src="imagenes/face.ico" alt="Logo Tecnocat"></a>
+            <a href="https://www.instagram.com/_tecnocat_?igsh=ZTFnb2pzYTV1MmM4" target="_blank"> <img src="imagenes/ig.ico" alt="Logo Tecnocat"></a>
+            <a href="https://wa.me/5217299923153" target="_blank"> <img src="imagenes/wat.ico" alt="Logo Tecnocat"></a>
+            <a href="https://www.tiktok.com/@__tecnocat_?_r=1&_t=ZS-97StlrDFvDI" target="_blank"> <img src="imagenes/tiktok.ico" alt="Logo Tecnocat"></a>
+			<a href="https://youtube.com/@tecnocat-10?si=jeOS-Mc5p8Jfr2y1" target="_blank"> <img src="imagenes/yutu.ico" alt="Logo Tecnocat"></a>
+        </div>
+        <p>© 2026 TECNOCAT · 9 vidas de experiencia técnica · Ixtapan de la Sal, Edo. Méx.</p>
+    </footer>
+
+</body>
+</html>
