@@ -1,5 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 
+/*
+  Nueva paleta:
+  - Fondo claro:      #f5f6f8  (gris muy suave)
+  - Fondo alt:        #eaecf0  (gris bajito)
+  - Oscuro principal: #2f3244  (gris pizarra oscuro)
+  - Oscuro secundario:#3a3d52  (gris pizarra medio)
+  - Azul acento:      #5b8def  (azul pizarra suave)
+  - Azul hover:       #3f6fd4  (azul más profundo)
+  - Texto:            #3c3f4a  (casi negro suave)
+  - Texto suave:      #6b7280
+*/
+
 /* --- Reset básico --- */
 * {
     margin: 0;
@@ -13,8 +25,8 @@ html {
 
 body {
     font-family: 'Inter', Arial, sans-serif;
-    background-color: #fafafa;
-    color: #333;
+    background-color: #f5f6f8;
+    color: #3c3f4a;
     line-height: 1.6;
 }
 
@@ -32,7 +44,7 @@ body {
 
 /* --- Encabezado --- */
 #encabezado {
-    background-color: #1a1a2e;
+    background-color: #2f3244;
     color: white;
     text-align: center;
     padding: 28px 20px 18px;
@@ -41,20 +53,20 @@ body {
 #encabezado h1 {
     font-size: 2.2rem;
     font-weight: 700;
-    color: #5b9fff;
+    color: #5b8def;
     font-style: italic;
     margin-bottom: 4px;
 }
 
 #encabezado p {
-    color: #9ca3af;
+    color: #9ba3b4;
     font-size: 0.85rem;
     letter-spacing: 1px;
 }
 
 /* --- Menú --- */
 #menu {
-    background-color: #16213e;
+    background-color: #3a3d52;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -69,7 +81,7 @@ body {
 
 .menu-principal > li > a {
     display: block;
-    color: #ccc;
+    color: #c5c9d6;
     padding: 14px 18px;
     text-decoration: none;
     font-size: 0.85rem;
@@ -79,7 +91,7 @@ body {
 
 .menu-principal > li > a:hover {
     color: white;
-    background-color: #5b9fff;
+    background-color: #5b8def;
 }
 
 /* Submenú desplegable */
@@ -92,11 +104,11 @@ body {
     position: absolute;
     top: 100%;
     left: 0;
-    background-color: #1a1a2e;
+    background-color: #2f3244;
     list-style: none;
     min-width: 160px;
     border-radius: 0 0 8px 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     z-index: 50;
 }
 
@@ -105,7 +117,7 @@ body {
 }
 
 .submenu li a {
-    color: #bbb;
+    color: #b0b7c8;
     padding: 10px 18px;
     text-decoration: none;
     display: block;
@@ -114,7 +126,7 @@ body {
 }
 
 .submenu li a:hover {
-    background-color: #5b9fff;
+    background-color: #5b8def;
     color: white;
 }
 
@@ -125,7 +137,7 @@ body {
     margin: 30px auto;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
 }
 
 .carrusel {
@@ -151,7 +163,7 @@ body {
     left: 0;
     right: 0;
     padding: 30px 24px 20px;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
 }
 
 .slide-texto h2 {
@@ -162,7 +174,7 @@ body {
 }
 
 .slide-texto p {
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255, 255, 255, 0.82);
     font-size: 0.9rem;
 }
 
@@ -171,7 +183,7 @@ body {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background: rgba(0, 0, 0, 0.35);
+    background: rgba(47, 50, 68, 0.45);
     color: white;
     border: none;
     font-size: 1.3rem;
@@ -184,7 +196,7 @@ body {
 }
 
 .flecha:hover {
-    background: rgba(91, 159, 255, 0.7);
+    background: rgba(91, 141, 239, 0.75);
 }
 
 .flecha.izq { left: 12px; }
@@ -211,7 +223,7 @@ body {
 }
 
 .punto.activo {
-    background: #5b9fff;
+    background: #5b8def;
 }
 
 /* --- Secciones --- */
@@ -224,13 +236,13 @@ body {
 .seccion h1 {
     text-align: center;
     font-size: 1.6rem;
-    color: #1a1a2e;
+    color: #2f3244;
     margin-bottom: 8px;
 }
 
 .descripcion {
     text-align: center;
-    color: #666;
+    color: #6b7280;
     font-size: 0.9rem;
     margin-bottom: 30px;
     max-width: 550px;
@@ -240,7 +252,7 @@ body {
 
 /* Fondo alternado */
 .fondo-alt {
-    background-color: #f0f4f8;
+    background-color: #eaecf0;
     max-width: none;
     padding-left: 20px;
     padding-right: 20px;
@@ -267,7 +279,7 @@ body {
 
 .tarjeta {
     background: white;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #dde1ea;
     border-radius: 10px;
     padding: 28px 24px;
     transition: transform 0.2s, box-shadow 0.2s;
@@ -275,18 +287,18 @@ body {
 
 .tarjeta:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
 }
 
 .tarjeta h2 {
-    color: #5b9fff;
+    color: #5b8def;
     font-size: 1.1rem;
     font-weight: 700;
     margin-bottom: 10px;
 }
 
 .tarjeta p {
-    color: #555;
+    color: #6b7280;
     font-size: 0.88rem;
     line-height: 1.65;
 }
@@ -299,20 +311,20 @@ body {
 }
 
 .tabla-servicios th {
-    background-color: #5b9fff;
+    background-color: #5b8def;
     color: white;
     font-size: 1.1rem;
     font-weight: 700;
     padding: 14px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #dde1ea;
     width: 50%;
 }
 
 .tabla-servicios td {
     background-color: white;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #dde1ea;
     padding: 24px;
-    color: #555;
+    color: #6b7280;
     font-size: 0.88rem;
     line-height: 1.65;
     vertical-align: top;
@@ -322,7 +334,7 @@ body {
 .subtitulo-cursos {
     text-align: center;
     font-size: 1.25rem;
-    color: #1a1a2e;
+    color: #2f3244;
     margin: 40px 0 20px;
 }
 
@@ -334,7 +346,7 @@ body {
 
 .curso {
     background: white;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #dde1ea;
     border-radius: 10px;
     padding: 20px;
     text-align: center;
@@ -343,7 +355,7 @@ body {
 
 .curso:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
 }
 
 .curso-icono {
@@ -353,19 +365,19 @@ body {
 
 .curso h3 {
     font-size: 0.95rem;
-    color: #1a1a2e;
+    color: #2f3244;
     margin-bottom: 6px;
 }
 
 .curso p {
-    color: #666;
+    color: #6b7280;
     font-size: 0.8rem;
     margin-bottom: 14px;
     line-height: 1.5;
 }
 
 .curso button {
-    background-color: #5b9fff;
+    background-color: #5b8def;
     color: white;
     border: none;
     padding: 8px 18px;
@@ -378,19 +390,19 @@ body {
 }
 
 .curso button:hover {
-    background-color: #3a7fe0;
+    background-color: #3f6fd4;
 }
 
 /* --- Pie de página --- */
 footer {
-    background-color: #1a1a2e;
+    background-color: #2f3244;
     text-align: center;
     padding: 20px;
     margin-top: 30px;
 }
 
 footer p {
-    color: #888;
+    color: #9ba3b4;
     font-size: 0.8rem;
 }
 
@@ -401,15 +413,15 @@ footer p {
     margin: 10px auto 0;
     padding: 30px 28px;
     border-radius: 10px;
-    border: 1px solid #e5e7eb;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border: 1px solid #dde1ea;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
 }
 
 .form-contenedor label {
     font-weight: 600;
     display: block;
     margin-top: 14px;
-    color: #1a1a2e;
+    color: #2f3244;
     font-size: 0.85rem;
 }
 
@@ -422,7 +434,7 @@ footer p {
     width: 100%;
     padding: 9px 10px;
     margin-top: 6px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #dde1ea;
     border-radius: 6px;
     font-family: 'Inter', Arial, sans-serif;
     font-size: 0.88rem;
@@ -445,7 +457,7 @@ footer p {
 .form-contenedor input[type="submit"],
 .form-contenedor input[type="reset"],
 .form-contenedor input[type="button"] {
-    background-color: #5b9fff;
+    background-color: #5b8def;
     color: white;
     border: none;
     padding: 10px 22px;
@@ -459,18 +471,18 @@ footer p {
 .form-contenedor input[type="submit"]:hover,
 .form-contenedor input[type="reset"]:hover,
 .form-contenedor input[type="button"]:hover {
-    background-color: #3a7fe0;
+    background-color: #3f6fd4;
 }
 
 .form-nota {
     text-align: center;
     font-size: 0.82rem;
-    color: #888;
+    color: #9ba3b4;
     margin-top: 16px;
 }
 
 .form-nota a {
-    color: #5b9fff;
+    color: #5b8def;
     text-decoration: none;
     font-weight: 600;
 }
@@ -484,13 +496,13 @@ footer p {
 }
 
 .redes-sociales a {
-    color: #9ca3af;
+    color: #9ba3b4;
     font-size: 1.4rem;
     transition: color 0.2s, transform 0.2s;
 }
 
 .redes-sociales a:hover {
-    color: #5b9fff;
+    color: #5b8def;
     transform: translateY(-2px);
 }
 
@@ -503,18 +515,18 @@ footer p {
 .video-contenedor video {
     width: 100%;
     border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
     background: #000;
 }
 
 .video-contenedor h3 {
-    color: #1a1a2e;
+    color: #2f3244;
     margin: 14px 0 4px;
     font-size: 1.05rem;
 }
 
 .video-contenedor p {
-    color: #666;
+    color: #6b7280;
     font-size: 0.85rem;
 }
 
@@ -561,14 +573,14 @@ footer p {
     }
 }
 
-
+/* --- Carrusel CSS puro --- */
 .carrusel-contenedor {
     position: relative;
     max-width: 960px;
     margin: 30px auto;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
 }
 
 .carrusel-css {
@@ -578,7 +590,7 @@ footer p {
 }
 
 .slide-css {
-    min-width: 25%;     /* Muy importante: 100%/4 */
+    min-width: 25%;
     flex-shrink: 0;
     position: relative;
 }
